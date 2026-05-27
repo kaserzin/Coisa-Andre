@@ -6,7 +6,7 @@ int main()
 
   TipoFuncionario f1 ={"Gabriel David", "123.456.789-33", 3000, FUNCIONARIO};
 
-  TipoFuncionario f2 ={"Bruno", "123.456.789-44", 9000, DIRETOR};
+  TipoFuncionario f2 ={"Jorge", "123.456.789-44", 9000, DIRETOR};
 
   TipoFuncionario f3 ={"Gabriel Pereira", "123.456.789-55", 5000, COORDENADOR};
 
